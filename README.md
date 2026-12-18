@@ -1,3 +1,4 @@
+* Spirit of The Row (12x), San Jose
 * Christmas in the Park (12x), San Jose
 * Holidays (7x), San Francisco
 * Thanksgiving Pie & Gratitude, Accenture Mountain View
